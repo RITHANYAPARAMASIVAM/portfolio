@@ -1,0 +1,77 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Definition of the design system. All colors, gradients, fonts, etc should be defined here. 
+All colors MUST be HSL.
+*/
+
+@layer base {
+  :root {
+    /* Dark theme by default - deep slate backgrounds with vibrant accents */
+    --background: 222 47% 11%;
+    --foreground: 213 31% 91%;
+
+    --card: 224 37% 15%;
+    --card-foreground: 213 31% 91%;
+
+    --popover: 224 37% 15%;
+    --popover-foreground: 213 31% 91%;
+
+    --primary: 189 95% 42%;
+    --primary-foreground: 222 47% 11%;
+
+    --secondary: 351 95% 71%;
+    --secondary-foreground: 222 47% 11%;
+
+    --muted: 223 35% 20%;
+    --muted-foreground: 215 20% 65%;
+
+    --accent: 189 95% 42%;
+    --accent-foreground: 222 47% 11%;
+
+    --destructive: 0 84% 60%;
+    --destructive-foreground: 213 31% 91%;
+
+    --border: 223 35% 25%;
+    --input: 223 35% 20%;
+    --ring: 189 95% 42%;
+
+    --radius: 0.75rem;
+
+    /* Custom design tokens */
+    --gradient-primary: linear-gradient(135deg, hsl(189 95% 42%), hsl(195 85% 55%));
+    --gradient-secondary: linear-gradient(135deg, hsl(351 95% 71%), hsl(340 85% 65%));
+    --gradient-hero: linear-gradient(135deg, hsl(222 47% 11%) 0%, hsl(224 37% 15%) 50%, hsl(223 35% 20%) 100%);
+    
+    --shadow-glow: 0 0 30px hsl(189 95% 42% / 0.3);
+    --shadow-card: 0 10px 30px -10px hsl(222 47% 11% / 0.5);
+    
+    --transition-smooth: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground;
+    font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    @apply font-bold;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground;
+  }
+}
